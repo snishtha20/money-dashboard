@@ -1,12 +1,10 @@
-<h1 align="center">💰 Money Dashboard</h1>
+ <h1 align="center">💰 Money Dashboard</h1>
 
 <p align="center">
   An interactive personal finance dashboard built using Python, Pandas, and Streamlit.
 </p>
 
----
-
-## 📌 Project Overview
+### 📌 Project Overview
 
 Money Dashboard is a personal finance data analysis and visualization project that helps users understand their financial activities, track savings, and analyze spending patterns.
 
@@ -14,7 +12,7 @@ It processes transaction data from a CSV file and presents useful financial insi
 
 The project uses a synthetic transaction dataset covering January to December 2026 to demonstrate financial analysis across different months.
 
-## ✨ Features
+### ✨ Features
 
 - **Financial Overview:** Displays total income, total expenses, net savings, and average daily spending.
 - **Date Range Filtering:** Filters financial data based on a selected date range.
@@ -26,7 +24,7 @@ The project uses a synthetic transaction dataset covering January to December 20
 - **Data Cleaning:** Handles date formatting, category standardization, duplicate records, and data preparation.
 - **Unit Testing:** Uses pytest to validate financial calculations, filtering functions, and edge cases.
 
-## 🛠️ Technologies Used
+### 🛠️ Technologies Used
 
 - **Python** – Core programming language.
 - **Pandas** – Data cleaning, manipulation, and analysis.
@@ -34,7 +32,7 @@ The project uses a synthetic transaction dataset covering January to December 20
 - **Pytest** – Unit testing and validation.
 - **CSV** – Transaction data storage.
 
-## 📂 Project Structure
+### 📂 Project Structure
 
 ```text
 money-dashboard/
@@ -55,7 +53,7 @@ money-dashboard/
 └── README.md
 ```
 
-### File Description
+#### File Description
 
 | File | Description |
 |---|---|
@@ -67,27 +65,27 @@ money-dashboard/
 | `requirements.txt` | Lists project dependencies. |
 | `.gitignore` | Specifies files and folders Git should ignore. |
 
-## ⚙️ Installation and Setup
+### ⚙️ Installation and Setup
 
-### 1. Clone the Repository
+#### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/snishtha20/money-dashboard.git
 ```
 
-### 2. Navigate to the Project Directory
+#### 2. Navigate to the Project Directory
 
 ```bash
 cd money-dashboard
 ```
 
-### 3. Install Dependencies
+#### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run the Application
+#### 4. Run the Application
 
 ```bash
 streamlit run app.py
@@ -95,7 +93,7 @@ streamlit run app.py
 
 The dashboard will open in your default web browser.
 
-## 🧪 Running Tests
+### 🧪 Running Tests
 
 The project uses pytest to verify financial calculations, filtering functions, and edge cases.
 
@@ -105,22 +103,10 @@ Run the following command from the project directory:
 pytest -v
 ```
 
-<!-- ## 📸 Dashboard Preview
-
-### Dashboard Overview
-
-![Dashboard Overview](screenshots/dashboard-overview.png)
-
-### Expense Details
-
-![Expense Details](screenshots/dashboard-details.png) -->
-
-## 👩‍💻 Author
+### 👩‍💻 Author
 
 **Nishtha Singh**
 
 B.Tech – Computer Science and Engineering
-
----
 
 ⭐ If you find this project useful, feel free to explore the repository!
