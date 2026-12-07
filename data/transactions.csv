@@ -1,91 +1,477 @@
-﻿Date,Description,Category,Amount,Type
-01-09-2026,Breakfast,Food,40,Expense
-02-09-2026,Auto fare,Transportation,30,Expense
-03-09-2026,Pocket money received,Pocket Money,3000,Income
-04-09-2026,Lunch,Food,80,Expense
-05-09-2026,Notebook purchase,Education,120,Expense
-06-09-2026,Mobile recharge,Bills & Recharge,239,Expense
-07-09-2026,Snacks,Food,50,Expense
-08-09-2026,Bus fare,Transportation,40,Expense
-09-09-2026,Online course,Education,499,Expense
-10-09-2026,Gift received,Gift,500,Income
-11-09-2026,Dinner,Food,100,Expense
-12-09-2026,Shopping,Shopping,650,Expense
-13-09-2026,Movie ticket,Entertainment,180,Expense
-14-09-2026,Medicine,Healthcare,150,Expense
-15-09-2026,Pocket money received,Pocket Money,2000,Income
-16-09-2026,Breakfast,Food,45,Expense
-17-09-2026,Auto fare,Transportation,50,Expense
-18-09-2026,Stationery,Education,90,Expense
-19-09-2026,Personal care products,Personal Care,250,Expense
-20-09-2026,Dinner,Food,200,Expense
-21-09-2026,Tea and snacks,Food,60,Expense
-22-09-2026,Auto fare,Transportation,35,Expense
-23-09-2026,Pocket money received,Pocket Money,1500,Income
-24-09-2026,Practical notebook,Education,100,Expense
-25-09-2026,Lunch,Food,90,Expense
-26-09-2026,Face wash,Personal Care,120,Expense
-27-09-2026,Bus fare,Transportation,30,Expense
-28-09-2026,Movie with friends,Entertainment,200,Expense
-29-09-2026,Gift received,Gift,300,Income
-30-09-2026,Dinner,Food,110,Expense
-01-10-2026,Breakfast,Food,50,Expense
-02-10-2026,Auto fare,Transportation,40,Expense
-03-10-2026,Pocket money received,Pocket Money,3000,Income
-04-10-2026,Lunch,Food,90,Expense
-05-10-2026,Assignment printout,Education,60,Expense
-06-10-2026,Mobile recharge,Bills & Recharge,239,Expense
-07-10-2026,Snacks,Food,40,Expense
-08-10-2026,Bus fare,Transportation,30,Expense
-09-10-2026,Online course,Education,499,Expense
-10-10-2026,Gift received,Gift,500,Income
-11-10-2026,Dinner,Food,120,Expense
-12-10-2026,Clothing,Shopping,450,Expense
-13-10-2026,Movie ticket,Entertainment,180,Expense
-14-10-2026,Medicine,Healthcare,100,Expense
-15-10-2026,Pocket money received,Pocket Money,2000,Income
-16-10-2026,Breakfast,Food,45,Expense
-17-10-2026,Auto fare,Transportation,50,Expense
-18-10-2026,Notebook,Education,80,Expense
-19-10-2026,Shampoo and soap,Personal Care,180,Expense
-20-10-2026,Dinner,Food,150,Expense
-21-10-2026,Tea and snacks,Food,55,Expense
-22-10-2026,Auto fare,Transportation,35,Expense
-23-10-2026,Pocket money received,Pocket Money,1500,Income
-24-10-2026,Study material,Education,150,Expense
-25-10-2026,Lunch,Food,90,Expense
-26-10-2026,Personal care products,Personal Care,120,Expense
-27-10-2026,Bus fare,Transportation,30,Expense
-28-10-2026,Movie with friends,Entertainment,200,Expense
-29-10-2026,Gift received,Gift,300,Income
-30-10-2026,Dinner,Food,110,Expense
-01-11-2026,Breakfast,Food,45,Expense
-02-11-2026,Bus fare,Transportation,35,Expense
-03-11-2026,Pocket money received,Pocket Money,3500,Income
-04-11-2026,Lunch,Food,85,Expense
-05-11-2026,Study material,Education,250,Expense
-06-11-2026,Internet recharge,Bills & Recharge,199,Expense
-07-11-2026,Snacks,Food,60,Expense
-08-11-2026,Auto fare,Transportation,45,Expense
-09-11-2026,Stationery,Education,100,Expense
-10-11-2026,Freelance payment,Other Income,1000,Income
-11-11-2026,Dinner,Food,130,Expense
-12-11-2026,Shopping,Shopping,550,Expense
-13-11-2026,Movie ticket,Entertainment,200,Expense
-14-11-2026,Medicine,Healthcare,120,Expense
-15-11-2026,Pocket money received,Pocket Money,2000,Income
-16-11-2026,Breakfast,Food,50,Expense
-17-11-2026,Bus fare,Transportation,40,Expense
-18-11-2026,Course subscription,Education,299,Expense
-19-11-2026,Personal care products,Personal Care,150,Expense
-20-11-2026,Dinner,Food,110,Expense
-21-11-2026,Tea and snacks,Food,50,Expense
-22-11-2026,Auto fare,Transportation,40,Expense
-23-11-2026,Pocket money received,Pocket Money,1500,Income
-24-11-2026,Exam stationery,Education,120,Expense
-25-11-2026,Lunch,Food,100,Expense
-26-11-2026,Personal care products,Personal Care,130,Expense
-27-11-2026,Bus fare,Transportation,35,Expense
-28-11-2026,Movie with friends,Entertainment,180,Expense
-29-11-2026,Gift received,Gift,250,Income
-30-11-2026,Dinner,Food,120,Expense
+Date,Description,Category,Amount,Type
+01-01-2026,Course fee,Education,307,expense
+01-01-2026,Fruits and vegetables,Food,435,expense
+01-02-2026,Health supplies,Healthcare,1049,expense
+01-03-2026,Mobile recharge,Bills & Recharge,1154,expense
+01-03-2026,Personal items,Personal Care,637,expense
+01-04-2026,Outing,Entertainment,701,expense
+01-04-2026,Cab ride,Transportation,253,expense
+01-06-2026,Clothing,Shopping,1965,expense
+01-07-2026,Cafe,Food,587,expense
+01-08-2026,Snacks,Food,147,expense
+01-08-2026,Personal items,Personal Care,637,expense
+01-09-2026,Stationery,Education,824,expense
+01-09-2026,Haircut,Personal Care,351,expense
+01-12-2026,Lunch,Food,238,expense
+01-12-2026,Clothing,Shopping,1687,expense
+01-12-2026,Bank interest,Interest,176,income
+02-01-2026,Shoes,Shopping,259,expense
+02-02-2026,Games,Entertainment,483,expense
+02-02-2026,Online purchase,Shopping,1976,expense
+02-03-2026,Internet bill,Bills & Recharge,834,expense
+02-03-2026,Online course,Education,1599,expense
+02-03-2026,Cafe,Food,117,expense
+02-04-2026,Cafe,Food,376,expense
+02-04-2026,Medicine,Healthcare,731,expense
+02-04-2026,Shoes,Shopping,1093,expense
+02-05-2026,Books,Education,1762,expense
+02-07-2026,Snacks,Food,349,expense
+02-07-2026,Auto fare,Transportation,340,expense
+02-08-2026,Fruits and vegetables,Food,362,expense
+02-08-2026,Skincare,Personal Care,439,expense
+02-09-2026,Course fee,Education,347,expense
+02-09-2026,Cafe,Food,236,expense
+02-11-2026,Internet bill,Bills & Recharge,429,expense
+03-01-2026,Haircut,Personal Care,111,expense
+03-01-2026,Haircut,Personal Care,392,expense
+03-02-2026,Cab ride,Transportation,91,expense
+03-05-2026,Lunch,Food,431,expense
+03-06-2026,Utility payment,Bills & Recharge,658,expense
+03-06-2026,Mobile recharge,Bills & Recharge,501,expense
+03-06-2026,Books,Education,1397,expense
+03-08-2026,Electricity bill,Bills & Recharge,692,expense
+03-08-2026,Medicine,Healthcare,143,expense
+03-08-2026,Train ticket,Transportation,54,expense
+03-10-2026,Scholarship credit,Scholarship,1500,income
+03-11-2026,Stationery,Education,1537,expense
+03-12-2026,Outing,Entertainment,835,expense
+03-12-2026,Monthly salary,Salary,15190,income
+04-03-2026,Fruits and vegetables,Food,470,expense
+04-04-2026,Snacks,Food,523,expense
+04-04-2026,Household items,Shopping,1445,expense
+04-04-2026,Cab ride,Transportation,184,expense
+04-05-2026,Snacks,Food,552,expense
+04-06-2026,Online purchase,Shopping,1291,expense
+04-07-2026,Household items,Shopping,1161,expense
+04-10-2026,Bus pass,Transportation,341,expense
+04-11-2026,Fruits and vegetables,Food,372,expense
+04-12-2026,Auto fare,Transportation,321,expense
+05-01-2026,Lunch,Food,416,expense
+05-02-2026,Outing,Entertainment,660,expense
+05-02-2026,Outing,Entertainment,561,expense
+05-02-2026,Snacks,Food,313,expense
+05-04-2026,Bank interest,Interest,58,income
+05-05-2026,Event ticket,Entertainment,378,expense
+05-05-2026,Health supplies,Healthcare,1230,expense
+05-07-2026,Utility payment,Bills & Recharge,646,expense
+05-07-2026,Scholarship credit,Scholarship,1500,income
+05-08-2026,Fruits and vegetables,Food,602,expense
+05-08-2026,Lunch,Food,160,expense
+05-10-2026,Snacks,Food,601,expense
+05-11-2026,Groceries,Food,104,expense
+05-12-2026,Mobile recharge,Bills & Recharge,179,expense
+05-12-2026,Groceries,Food,363,expense
+06-02-2026,Internet bill,Bills & Recharge,874,expense
+06-02-2026,Groceries,Food,408,expense
+06-02-2026,Lunch,Food,188,expense
+06-02-2026,Skincare,Personal Care,480,expense
+06-02-2026,Accessories,Shopping,1445,expense
+06-05-2026,Toiletries,Personal Care,268,expense
+06-06-2026,Electricity bill,Bills & Recharge,452,expense
+06-07-2026,Fuel,Transportation,128,expense
+06-09-2026,Toiletries,Personal Care,516,expense
+06-10-2026,Groceries,Food,408,expense
+06-10-2026,Lunch,Food,328,expense
+06-12-2026,Toiletries,Personal Care,645,expense
+06-12-2026,Clothing,Shopping,437,expense
+07-01-2026,Stationery,Education,497,expense
+07-01-2026,Fruits and vegetables,Food,236,expense
+07-02-2026,Fruits and vegetables,Food,256,expense
+07-02-2026,Cafe,Food,376,expense
+07-03-2026,Mobile recharge,Bills & Recharge,312,expense
+07-04-2026,Groceries,Food,257,expense
+07-06-2026,Utility payment,Bills & Recharge,385,expense
+07-08-2026,Online course,Education,936,expense
+07-08-2026,Dinner,Food,558,expense
+07-08-2026,Household items,Shopping,276,expense
+07-11-2026,Electricity bill,Bills & Recharge,383,expense
+07-12-2026,Accessories,Shopping,1317,expense
+08-01-2026,Mobile recharge,Bills & Recharge,150,expense
+08-01-2026,Auto fare,Transportation,178,expense
+08-01-2026,Train ticket,Transportation,124,expense
+08-02-2026,Internet bill,Bills & Recharge,757,expense
+08-04-2026,Personal items,Personal Care,599,expense
+08-04-2026,Monthly salary,Salary,16478,income
+08-05-2026,Fruits and vegetables,Food,542,expense
+08-05-2026,Personal items,Personal Care,459,expense
+08-05-2026,Bus pass,Transportation,55,expense
+08-06-2026,Electricity bill,Bills & Recharge,801,expense
+08-06-2026,Dinner,Food,646,expense
+08-06-2026,Skincare,Personal Care,228,expense
+08-06-2026,Design work,Freelancing,1432,income
+08-09-2026,Groceries,Food,149,expense
+08-10-2026,Snacks,Food,95,expense
+08-10-2026,Personal items,Personal Care,217,expense
+08-11-2026,Course fee,Education,1313,expense
+08-11-2026,Groceries,Food,580,expense
+08-11-2026,Cafe,Food,553,expense
+08-12-2026,Lunch,Food,394,expense
+09-02-2026,Fruits and vegetables,Food,266,expense
+09-02-2026,Cab ride,Transportation,240,expense
+09-06-2026,Electricity bill,Bills & Recharge,273,expense
+09-06-2026,Games,Entertainment,763,expense
+09-06-2026,Bus pass,Transportation,123,expense
+09-07-2026,Skincare,Personal Care,419,expense
+09-07-2026,Toiletries,Personal Care,560,expense
+09-07-2026,Bank interest,Interest,44,income
+09-08-2026,Fruits and vegetables,Food,89,expense
+09-08-2026,Auto fare,Transportation,95,expense
+09-10-2026,Fruits and vegetables,Food,461,expense
+09-10-2026,Tutoring income,Freelancing,3058,income
+09-12-2026,Household items,Shopping,554,expense
+10-03-2026,Shoes,Shopping,1797,expense
+10-04-2026,Lunch,Food,108,expense
+10-04-2026,Medical tests,Healthcare,1016,expense
+10-06-2026,Games,Entertainment,427,expense
+10-08-2026,Course fee,Education,607,expense
+10-08-2026,Medicine,Healthcare,914,expense
+10-08-2026,Train ticket,Transportation,328,expense
+10-09-2026,Health supplies,Healthcare,107,expense
+10-09-2026,Skincare,Personal Care,466,expense
+10-10-2026,Snacks,Food,441,expense
+10-10-2026,Medical tests,Healthcare,1165,expense
+10-10-2026,Train ticket,Transportation,176,expense
+10-11-2026,Fruits and vegetables,Food,242,expense
+10-11-2026,Lunch,Food,473,expense
+10-12-2026,Event ticket,Entertainment,118,expense
+10-12-2026,Clothing,Shopping,1868,expense
+11-01-2026,Stationery,Education,1606,expense
+11-01-2026,Groceries,Food,151,expense
+11-01-2026,Dinner,Food,288,expense
+11-02-2026,Electricity bill,Bills & Recharge,1022,expense
+11-02-2026,Snacks,Food,587,expense
+11-03-2026,Utility payment,Bills & Recharge,764,expense
+11-03-2026,Shoes,Shopping,810,expense
+11-03-2026,Clothing,Shopping,1072,expense
+11-03-2026,Freelance project,Freelancing,1422,income
+11-05-2026,Groceries,Food,95,expense
+11-05-2026,Household items,Shopping,591,expense
+11-05-2026,Auto fare,Transportation,137,expense
+11-06-2026,Online course,Education,315,expense
+11-07-2026,Online purchase,Shopping,741,expense
+11-08-2026,Shoes,Shopping,953,expense
+11-09-2026,Internet bill,Bills & Recharge,400,expense
+11-09-2026,Online course,Education,592,expense
+11-11-2026,Books,Education,1380,expense
+12-01-2026,Snacks,Food,606,expense
+12-01-2026,Bank interest,Interest,177,income
+12-02-2026,Mobile recharge,Bills & Recharge,976,expense
+12-02-2026,Design work,Freelancing,1408,income
+12-04-2026,Books,Education,1788,expense
+12-05-2026,Shoes,Shopping,378,expense
+12-07-2026,OTT subscription,Entertainment,423,expense
+12-08-2026,Monthly salary,Salary,16205,income
+12-09-2026,Lunch,Food,588,expense
+12-10-2026,Study material,Education,1497,expense
+12-10-2026,Train ticket,Transportation,263,expense
+12-11-2026,Shoes,Shopping,1253,expense
+13-01-2026,Skincare,Personal Care,140,expense
+13-03-2026,Utility payment,Bills & Recharge,347,expense
+13-04-2026,Doctor consultation,Healthcare,762,expense
+13-04-2026,Fuel,Transportation,380,expense
+13-04-2026,Design work,Freelancing,1303,income
+13-05-2026,Accessories,Shopping,1700,expense
+13-06-2026,Outing,Entertainment,328,expense
+13-06-2026,Event ticket,Entertainment,122,expense
+13-06-2026,Toiletries,Personal Care,439,expense
+13-06-2026,Fuel,Transportation,257,expense
+13-06-2026,Cab ride,Transportation,399,expense
+13-07-2026,Electricity bill,Bills & Recharge,696,expense
+13-07-2026,Course fee,Education,1071,expense
+13-07-2026,Lunch,Food,376,expense
+13-07-2026,Snacks,Food,149,expense
+13-07-2026,Personal items,Personal Care,224,expense
+13-07-2026,Accessories,Shopping,1327,expense
+13-08-2026,Movie ticket,Entertainment,275,expense
+13-09-2026,Event ticket,Entertainment,386,expense
+13-12-2026,Dinner,Food,469,expense
+13-12-2026,Accessories,Shopping,1882,expense
+13-12-2026,Auto fare,Transportation,82,expense
+14-01-2026,Train ticket,Transportation,418,expense
+14-01-2026,Fuel,Transportation,395,expense
+14-02-2026,Dinner,Food,490,expense
+14-04-2026,Study material,Education,293,expense
+14-05-2026,Shoes,Shopping,1893,expense
+14-08-2026,Groceries,Food,519,expense
+14-08-2026,Groceries,Food,422,expense
+14-10-2026,Books,Education,1345,expense
+14-12-2026,Mobile recharge,Bills & Recharge,1200,expense
+14-12-2026,Toiletries,Personal Care,149,expense
+15-02-2026,Bank interest,Interest,76,income
+15-03-2026,Groceries,Food,171,expense
+15-03-2026,Monthly salary,Salary,15750,income
+15-05-2026,Internet bill,Bills & Recharge,419,expense
+15-05-2026,Cab ride,Transportation,184,expense
+15-05-2026,Freelance project,Freelancing,3147,income
+15-06-2026,Course fee,Education,1137,expense
+15-07-2026,Utility payment,Bills & Recharge,999,expense
+15-07-2026,Cafe,Food,116,expense
+15-07-2026,Lunch,Food,163,expense
+15-07-2026,Monthly salary,Salary,15013,income
+15-08-2026,Online purchase,Shopping,364,expense
+15-08-2026,Cab ride,Transportation,390,expense
+15-09-2026,Train ticket,Transportation,135,expense
+15-10-2026,Movie ticket,Entertainment,237,expense
+15-11-2026,Movie ticket,Entertainment,593,expense
+15-11-2026,Snacks,Food,371,expense
+15-11-2026,Cab ride,Transportation,364,expense
+15-12-2026,Design work,Freelancing,2848,income
+16-01-2026,Bus pass,Transportation,232,expense
+16-02-2026,Dinner,Food,610,expense
+16-03-2026,Electricity bill,Bills & Recharge,1118,expense
+16-03-2026,Clothing,Shopping,2012,expense
+16-05-2026,Lunch,Food,296,expense
+16-05-2026,Shoes,Shopping,1797,expense
+16-05-2026,Bus pass,Transportation,410,expense
+16-06-2026,Internet bill,Bills & Recharge,162,expense
+16-06-2026,Utility payment,Bills & Recharge,993,expense
+16-06-2026,Scholarship credit,Scholarship,1500,income
+16-07-2026,Doctor consultation,Healthcare,886,expense
+16-10-2026,Train ticket,Transportation,256,expense
+16-10-2026,Bus pass,Transportation,103,expense
+16-10-2026,Monthly salary,Salary,15969,income
+16-11-2026,Stationery,Education,733,expense
+16-11-2026,Online course,Education,1567,expense
+16-11-2026,Personal items,Personal Care,440,expense
+16-11-2026,Haircut,Personal Care,601,expense
+16-12-2026,Event ticket,Entertainment,337,expense
+17-01-2026,Lunch,Food,569,expense
+17-01-2026,Online purchase,Shopping,1964,expense
+17-02-2026,Lunch,Food,361,expense
+17-02-2026,Household items,Shopping,833,expense
+17-03-2026,Dinner,Food,378,expense
+17-04-2026,Snacks,Food,550,expense
+17-06-2026,Stationery,Education,1546,expense
+17-07-2026,Books,Education,1594,expense
+17-07-2026,Study material,Education,186,expense
+17-07-2026,OTT subscription,Entertainment,498,expense
+17-07-2026,Haircut,Personal Care,460,expense
+17-07-2026,Train ticket,Transportation,262,expense
+17-09-2026,Utility payment,Bills & Recharge,229,expense
+17-09-2026,Movie ticket,Entertainment,777,expense
+17-10-2026,Lunch,Food,395,expense
+17-10-2026,Household items,Shopping,985,expense
+17-10-2026,Cab ride,Transportation,68,expense
+17-11-2026,Online course,Education,1116,expense
+17-11-2026,Cafe,Food,376,expense
+18-01-2026,Dinner,Food,168,expense
+18-02-2026,Lunch,Food,293,expense
+18-04-2026,Outing,Entertainment,818,expense
+18-05-2026,Internet bill,Bills & Recharge,175,expense
+18-06-2026,Monthly salary,Salary,14573,income
+18-07-2026,Books,Education,1484,expense
+18-07-2026,Online course,Education,526,expense
+18-07-2026,Household items,Shopping,1324,expense
+18-08-2026,Medical tests,Healthcare,731,expense
+18-09-2026,Skincare,Personal Care,266,expense
+18-10-2026,Stationery,Education,1659,expense
+18-10-2026,Study material,Education,1521,expense
+18-10-2026,Lunch,Food,465,expense
+18-10-2026,Auto fare,Transportation,377,expense
+18-11-2026,Mobile recharge,Bills & Recharge,507,expense
+18-12-2026,Mobile recharge,Bills & Recharge,692,expense
+18-12-2026,Internet bill,Bills & Recharge,796,expense
+19-01-2026,Snacks,Food,432,expense
+19-01-2026,Skincare,Personal Care,95,expense
+19-03-2026,Mobile recharge,Bills & Recharge,496,expense
+19-04-2026,Electricity bill,Bills & Recharge,355,expense
+19-04-2026,Movie ticket,Entertainment,665,expense
+19-04-2026,Dinner,Food,594,expense
+19-05-2026,Books,Education,1443,expense
+19-05-2026,Games,Entertainment,652,expense
+19-05-2026,Doctor consultation,Healthcare,625,expense
+19-06-2026,Stationery,Education,555,expense
+19-06-2026,Train ticket,Transportation,216,expense
+19-09-2026,Outing,Entertainment,526,expense
+19-09-2026,Medical tests,Healthcare,1124,expense
+19-09-2026,Train ticket,Transportation,393,expense
+20-01-2026,Accessories,Shopping,1368,expense
+20-01-2026,Fuel,Transportation,159,expense
+20-02-2026,Stationery,Education,213,expense
+20-02-2026,Groceries,Food,100,expense
+20-02-2026,Bus pass,Transportation,93,expense
+20-03-2026,Internet bill,Bills & Recharge,870,expense
+20-05-2026,Household items,Shopping,1665,expense
+20-07-2026,Books,Education,1475,expense
+20-09-2026,Utility payment,Bills & Recharge,709,expense
+20-09-2026,Books,Education,1248,expense
+20-09-2026,OTT subscription,Entertainment,138,expense
+20-09-2026,Cafe,Food,471,expense
+20-09-2026,Lunch,Food,538,expense
+20-09-2026,Dinner,Food,400,expense
+20-09-2026,Freelance project,Freelancing,1907,income
+20-10-2026,Snacks,Food,405,expense
+20-11-2026,OTT subscription,Entertainment,321,expense
+20-11-2026,Fuel,Transportation,100,expense
+20-12-2026,Snacks,Food,327,expense
+20-12-2026,Train ticket,Transportation,87,expense
+21-02-2026,Shoes,Shopping,766,expense
+21-03-2026,Bus pass,Transportation,354,expense
+21-04-2026,Online course,Education,604,expense
+21-04-2026,Accessories,Shopping,659,expense
+21-05-2026,Online purchase,Shopping,1400,expense
+21-05-2026,Household items,Shopping,887,expense
+21-07-2026,Freelance project,Freelancing,2149,income
+21-08-2026,Online purchase,Shopping,1417,expense
+21-08-2026,Scholarship credit,Scholarship,1500,income
+21-09-2026,Household items,Shopping,1054,expense
+22-01-2026,Stationery,Education,1491,expense
+22-01-2026,Haircut,Personal Care,222,expense
+22-01-2026,Freelance project,Freelancing,2578,income
+22-03-2026,Lunch,Food,558,expense
+22-03-2026,Doctor consultation,Healthcare,187,expense
+22-04-2026,Haircut,Personal Care,505,expense
+22-04-2026,Auto fare,Transportation,345,expense
+22-05-2026,Household items,Shopping,1707,expense
+22-06-2026,Movie ticket,Entertainment,736,expense
+22-06-2026,Household items,Shopping,2184,expense
+22-07-2026,Snacks,Food,518,expense
+22-07-2026,Cab ride,Transportation,175,expense
+22-08-2026,Household items,Shopping,1549,expense
+22-09-2026,Skincare,Personal Care,433,expense
+22-10-2026,Study material,Education,1760,expense
+22-10-2026,Groceries,Food,175,expense
+22-11-2026,Cafe,Food,144,expense
+22-12-2026,Internet bill,Bills & Recharge,207,expense
+22-12-2026,Scholarship credit,Scholarship,2000,income
+23-02-2026,Lunch,Food,517,expense
+23-03-2026,Fruits and vegetables,Food,82,expense
+23-03-2026,Clothing,Shopping,758,expense
+23-04-2026,Games,Entertainment,554,expense
+23-04-2026,Lunch,Food,366,expense
+23-09-2026,Accessories,Shopping,1965,expense
+23-10-2026,Bus pass,Transportation,209,expense
+23-11-2026,Study material,Education,1234,expense
+23-11-2026,Snacks,Food,196,expense
+23-12-2026,Doctor consultation,Healthcare,619,expense
+23-12-2026,Household items,Shopping,880,expense
+24-01-2026,Lunch,Food,503,expense
+24-01-2026,Household items,Shopping,1722,expense
+24-01-2026,Auto fare,Transportation,356,expense
+24-03-2026,Online course,Education,947,expense
+24-04-2026,Clothing,Shopping,978,expense
+24-05-2026,Study material,Education,153,expense
+24-07-2026,Snacks,Food,164,expense
+24-07-2026,Dinner,Food,329,expense
+24-07-2026,Fuel,Transportation,183,expense
+24-09-2026,OTT subscription,Entertainment,211,expense
+24-09-2026,Cafe,Food,602,expense
+24-09-2026,Bank interest,Interest,152,income
+24-10-2026,Outing,Entertainment,690,expense
+24-10-2026,Haircut,Personal Care,696,expense
+24-11-2026,Lunch,Food,268,expense
+25-02-2026,Auto fare,Transportation,250,expense
+25-03-2026,Groceries,Food,392,expense
+25-03-2026,Clothing,Shopping,1321,expense
+25-04-2026,Toiletries,Personal Care,390,expense
+25-05-2026,Train ticket,Transportation,293,expense
+25-06-2026,Course fee,Education,222,expense
+25-06-2026,Toiletries,Personal Care,586,expense
+25-09-2026,Stationery,Education,469,expense
+25-09-2026,Outing,Entertainment,271,expense
+25-09-2026,Scholarship credit,Scholarship,2500,income
+25-10-2026,Event ticket,Entertainment,261,expense
+25-10-2026,Lunch,Food,496,expense
+25-11-2026,Stationery,Education,1050,expense
+26-01-2026,Fruits and vegetables,Food,529,expense
+26-02-2026,Fruits and vegetables,Food,468,expense
+26-03-2026,Event ticket,Entertainment,780,expense
+26-03-2026,Cafe,Food,312,expense
+26-03-2026,Auto fare,Transportation,307,expense
+26-04-2026,Personal items,Personal Care,682,expense
+26-05-2026,Snacks,Food,618,expense
+26-06-2026,Cafe,Food,236,expense
+26-06-2026,Online purchase,Shopping,738,expense
+26-08-2026,Train ticket,Transportation,299,expense
+26-08-2026,Design work,Freelancing,2548,income
+26-10-2026,Lunch,Food,458,expense
+26-12-2026,Stationery,Education,1323,expense
+27-01-2026,Monthly salary,Salary,15546,income
+27-02-2026,Utility payment,Bills & Recharge,1082,expense
+27-02-2026,Stationery,Education,238,expense
+27-03-2026,Utility payment,Bills & Recharge,164,expense
+27-03-2026,Auto fare,Transportation,52,expense
+27-06-2026,Bank interest,Interest,82,income
+27-08-2026,Household items,Shopping,1073,expense
+27-08-2026,Bank interest,Interest,135,income
+27-09-2026,Event ticket,Entertainment,729,expense
+27-10-2026,Shoes,Shopping,756,expense
+27-11-2026,Dinner,Food,236,expense
+27-11-2026,Skincare,Personal Care,277,expense
+27-11-2026,Auto fare,Transportation,54,expense
+27-11-2026,Bank interest,Interest,52,income
+27-12-2026,Utility payment,Bills & Recharge,1041,expense
+27-12-2026,Outing,Entertainment,500,expense
+28-02-2026,Mobile recharge,Bills & Recharge,648,expense
+28-02-2026,Cafe,Food,626,expense
+28-02-2026,Monthly salary,Salary,16472,income
+28-02-2026,Scholarship credit,Scholarship,1500,income
+28-03-2026,Games,Entertainment,899,expense
+28-04-2026,Event ticket,Entertainment,495,expense
+28-04-2026,Lunch,Food,224,expense
+28-04-2026,Train ticket,Transportation,97,expense
+28-05-2026,Online purchase,Shopping,783,expense
+28-05-2026,Cab ride,Transportation,270,expense
+28-07-2026,Online purchase,Shopping,226,expense
+28-08-2026,Medicine,Healthcare,315,expense
+28-08-2026,Haircut,Personal Care,283,expense
+28-08-2026,Fuel,Transportation,141,expense
+28-09-2026,Utility payment,Bills & Recharge,995,expense
+28-10-2026,Skincare,Personal Care,357,expense
+28-11-2026,Online course,Education,1685,expense
+28-11-2026,Event ticket,Entertainment,421,expense
+28-11-2026,Online purchase,Shopping,292,expense
+28-11-2026,Scholarship credit,Scholarship,2000,income
+28-12-2026,Haircut,Personal Care,160,expense
+28-12-2026,Toiletries,Personal Care,326,expense
+28-12-2026,Haircut,Personal Care,150,expense
+28-12-2026,Cab ride,Transportation,313,expense
+29-01-2026,Internet bill,Bills & Recharge,384,expense
+29-04-2026,Auto fare,Transportation,80,expense
+29-06-2026,Dinner,Food,371,expense
+29-06-2026,Household items,Shopping,1135,expense
+29-06-2026,Bus pass,Transportation,290,expense
+29-08-2026,Cab ride,Transportation,226,expense
+29-10-2026,Bank interest,Interest,156,income
+29-11-2026,Outing,Entertainment,421,expense
+29-11-2026,Monthly salary,Salary,15127,income
+30-01-2026,Utility payment,Bills & Recharge,907,expense
+30-01-2026,Household items,Shopping,870,expense
+30-01-2026,Accessories,Shopping,442,expense
+30-03-2026,Fruits and vegetables,Food,366,expense
+30-03-2026,Household items,Shopping,769,expense
+30-03-2026,Bank interest,Interest,175,income
+30-04-2026,Lunch,Food,173,expense
+30-04-2026,Snacks,Food,405,expense
+30-05-2026,Lunch,Food,233,expense
+30-06-2026,Utility payment,Bills & Recharge,512,expense
+30-07-2026,Bus pass,Transportation,440,expense
+30-08-2026,Toiletries,Personal Care,509,expense
+30-08-2026,Accessories,Shopping,2179,expense
+30-08-2026,Cab ride,Transportation,70,expense
+30-09-2026,Books,Education,1705,expense
+30-09-2026,Train ticket,Transportation,341,expense
+30-09-2026,Monthly salary,Salary,14896,income
+30-10-2026,Groceries,Food,325,expense
+30-10-2026,Online purchase,Shopping,237,expense
+30-11-2026,Freelance project,Freelancing,2969,income
+30-12-2026,Lunch,Food,274,expense
+31-03-2026,Groceries,Food,519,expense
+31-03-2026,Online purchase,Shopping,359,expense
+31-05-2026,Mobile recharge,Bills & Recharge,363,expense
+31-05-2026,Online purchase,Shopping,1116,expense
+31-05-2026,Bank interest,Interest,71,income
+31-05-2026,Monthly salary,Salary,15809,income
+31-08-2026,Mobile recharge,Bills & Recharge,357,expense
+31-12-2026,Groceries,Food,310,expense
+31-12-2026,Household items,Shopping,989,expense
