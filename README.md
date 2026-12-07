@@ -1,6 +1,4 @@
-# 💰 Money Dashboard
-
-<h1 align="center">Money Dashboard</h1>
+<h1 align="center">💰 Money Dashboard</h1>
 
 <p align="center">
   An interactive personal finance dashboard built using Python, Pandas, and Streamlit.
