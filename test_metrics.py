@@ -1,6 +1,8 @@
 import pandas as pd
 import pytest
 import datetime
+from datetime import date
+from data_utils import load_and_clean, add_transaction
 from metrics import filter_by_date, filter_by_category, income_by_source, monthly_summary, expense_by_category, top_expenses, avg_daily_spend, overall_totals
 
 @pytest.fixture
@@ -161,3 +163,286 @@ def test_overall_totals_empty(empty_df):
 def test_overall_totals(sample_data):
     totals = overall_totals(sample_data)
     assert tuple(totals) == (2500,800,1700)
+
+
+def test_add_transaction(tmp_path):
+    test_file = tmp_path / "test_transactions.csv"
+    initial_data = pd.DataFrame(
+        {
+            "Date" : ["2026-12-01"],
+            "Description": ["Bus fare"],
+            "Category": ["Transportation"],
+            "Amount": [50],
+            "Type": ["expense"]
+        }
+    )
+    initial_data.to_csv(test_file, index=False)
+    add_transaction(test_file,"2026-12-08","Grocery shopping","food",500,"expense")
+    updated_data = pd.read_csv(test_file)
+
+    assert len(updated_data) ==2
+    assert updated_data.loc[1, "Description"] == "Grocery shopping"
+    assert updated_data.loc[1, "Category"] == "Food"
+    assert updated_data.loc[1, "Amount"] == 500
+    assert updated_data.loc[1, "Type"] == "expense"
+    assert updated_data.loc[1, "Date"] == "08-12-2026"
+    assert updated_data.loc[0, "Description"] == "Bus fare"
+    assert updated_data.loc[0, "Amount"] == 50
+
+def test_add_transaction_invalid_description(tmp_path):
+    test_file = tmp_path / "test_transactions.csv"
+    initial_data = pd.DataFrame(
+        {
+            "Date": [],
+            "Description": [],
+            "Category": [],
+            "Amount": [],
+            "Type": []
+        }
+    )
+    initial_data.to_csv(test_file, index=False)
+    with pytest.raises(ValueError):
+        add_transaction(
+            test_file, "2026-12-08", "   ", "Food", 500, "expense"
+    )
+
+def test_add_transaction_invalid_category(tmp_path):
+    test_file = tmp_path / "test_transactions.csv"
+    initial_data = pd.DataFrame(
+        {
+            "Date": [],
+            "Description": [],
+            "Category": [],
+            "Amount": [],
+            "Type": []
+        }
+    )
+    initial_data.to_csv(test_file, index=False)
+    with pytest.raises(ValueError):
+        add_transaction(
+            test_file, "2026-12-08", "Fruits", " ", 500, "expense"
+    )
+
+def test_add_transaction_nan_amount(tmp_path):
+    test_file = tmp_path / "transactions.csv"
+    pd.DataFrame(columns=["Date", "Description", "Category", "Amount", "Type"]).to_csv(
+        test_file, index=False
+    )
+
+    with pytest.raises(ValueError, match="Amount must be a finite number"):
+        add_transaction(test_file, "2026-12-08", "Lunch", "Food", float("nan"), "expense")
+
+def test_add_transaction_infinite_amount(tmp_path):
+    test_file = tmp_path / "transactions.csv"
+    pd.DataFrame(columns=["Date", "Description", "Category", "Amount", "Type"]).to_csv(
+        test_file, index=False
+    )
+
+    with pytest.raises(ValueError, match="Amount must be a finite number"):
+        add_transaction(test_file, "2026-12-08", "Lunch", "Food", float("inf"), "expense")
+
+def test_add_transaction_invalid_amount(tmp_path):
+    test_file = tmp_path / "test_transactions.csv"
+    initial_data = pd.DataFrame(
+        {
+            "Date": [],
+            "Description": [],
+            "Category": [],
+            "Amount": [],
+            "Type": []
+        }
+    )
+    initial_data.to_csv(test_file, index=False)
+    with pytest.raises(ValueError):
+        add_transaction(
+            test_file, "2026-12-08", "Fruits", "Food", "abc", "expense"
+    )
+
+def test_add_transaction_zero_amount(tmp_path):
+    test_file = tmp_path / "test_transactions.csv"
+    initial_data = pd.DataFrame(
+        {
+            "Date": [],
+            "Description": [],
+            "Category": [],
+            "Amount": [],
+            "Type": []
+        }
+    )
+    initial_data.to_csv(test_file, index=False)
+    with pytest.raises(ValueError):
+        add_transaction(
+            test_file, "2026-12-08", "Fruits", "Food", 0 , "expense"
+    )
+
+def test_add_transaction_negative_amount(tmp_path):
+    test_file = tmp_path / "test_transactions.csv"
+    initial_data = pd.DataFrame(
+        {
+            "Date": [],
+            "Description": [],
+            "Category": [],
+            "Amount": [],
+            "Type": []
+        }
+    )
+    initial_data.to_csv(test_file, index=False)
+    with pytest.raises(ValueError):
+        add_transaction(
+            test_file, "2026-12-08", "Fruits", "Food", -100 , "expense"
+    )
+
+def test_add_transaction_invalid_type(tmp_path):
+    test_file = tmp_path / "test_transactions.csv"
+    initial_data = pd.DataFrame(
+        {
+            "Date": [],
+            "Description": [],
+            "Category": [],
+            "Amount": [],
+            "Type": []
+        }
+    )
+    initial_data.to_csv(test_file, index=False)
+    with pytest.raises(ValueError):
+        add_transaction(
+            test_file, "2026-12-08", "Fruits", "Food", 500 , "salary"
+    )
+
+def test_load_and_clean_preserves_duplicate_transactions(tmp_path):
+    test_file = tmp_path / "test_transactions.csv"
+
+    initial_data = pd.DataFrame(
+        {
+            "Date": ["01-12-2026", "01-12-2026"],
+            "Description": ["Bus fare", "Bus fare"],
+            "Category": ["Transportation", "Transportation"],
+            "Amount": [50.0, 50.0],
+            "Type": ["expense", "expense"]
+        }
+    )
+
+    initial_data.to_csv(test_file, index=False)
+
+    updated_data = load_and_clean(test_file)
+
+    assert len(updated_data) == 2
+    assert list(updated_data["Description"]) == ["Bus fare", "Bus fare"]
+    assert list(updated_data["Amount"]) == [50.0, 50.0]
+
+
+def test_add_transaction_load_and_clean_round_trip(tmp_path):
+    test_file = tmp_path / "test_transactions.csv"
+
+    initial_data = pd.DataFrame(
+        {
+            "Date": ["01-12-2026"],
+            "Description": ["Bus fare"],
+            "Category": ["Transportation"],
+            "Amount": [50.0],
+            "Type": ["expense"]
+        }
+    )
+
+    initial_data.to_csv(test_file, index=False)
+
+    add_transaction(
+        test_file,
+        "2026-12-08",
+        "Grocery shopping",
+        "food",
+        500.0,
+        "expense"
+    )
+
+    updated_data = load_and_clean(test_file)
+
+    assert len(updated_data) == 2
+    assert updated_data.loc[1, "Description"] == "Grocery shopping"
+    assert updated_data.loc[1, "Category"] == "Food"
+    assert updated_data.loc[1, "Amount"] == 500.0
+    assert updated_data.loc[1, "Type"] == "expense"
+    assert updated_data.loc[1, "Date"] == pd.Timestamp("2026-12-08")
+
+
+def test_load_and_clean_sorts_dates_and_resets_index(tmp_path):
+    test_file = tmp_path / "test_transactions.csv"
+
+    test_data = pd.DataFrame({
+        "Date": ["20-12-2026", "05-12-2026", "12-12-2026"],
+        "Description": ["Dinner", "Bus fare", "Shopping"],
+        "Category": ["Food", "Transportation", "Shopping"],
+        "Amount": [300, 50, 200],
+        "Type": ["expense", "expense", "expense"]
+    })
+
+    test_data.to_csv(test_file, index=False)
+
+    result = load_and_clean(test_file)
+
+    assert result["Date"].is_monotonic_increasing
+    assert list(result.index) == [0, 1, 2]
+
+
+def test_add_transaction_rounds_amount_to_two_decimal_places(tmp_path):
+    test_file = tmp_path / "transactions.csv"
+
+    initial_data = pd.DataFrame({
+        "Date": [],
+        "Description": [],
+        "Category": [],
+        "Amount": [],
+        "Type": []
+    })
+
+    initial_data.to_csv(test_file, index=False)
+
+    add_transaction(
+        test_file,
+        "2026-12-08",
+        "Lunch",
+        "Food",
+        10.126,
+        "expense"
+    )
+
+    saved_data = pd.read_csv(test_file)
+
+    assert saved_data.loc[0, "Amount"] == 10.13
+
+def test_add_transaction_empty_amount(tmp_path):
+    test_file = tmp_path / "transactions.csv"
+
+    pd.DataFrame(columns=[
+        "Date", "Description", "Category", "Amount", "Type"
+    ]).to_csv(test_file, index=False)
+
+    with pytest.raises(ValueError, match="Amount is required"):
+        add_transaction(
+            test_file,
+            "2026-12-08",
+            "Lunch",
+            "Food",
+            None,
+            "expense"
+        )
+
+def test_add_transaction_accepts_date_object(tmp_path):
+    test_file = tmp_path / "transactions.csv"
+
+    pd.DataFrame(columns=[
+        "Date", "Description", "Category", "Amount", "Type"
+    ]).to_csv(test_file, index=False)
+
+    add_transaction(
+        test_file,
+        date(2026, 12, 8),
+        "Lunch",
+        "Food",
+        150,
+        "expense"
+    )
+
+    saved_data = pd.read_csv(test_file)
+
+    assert saved_data.loc[0, "Date"] == "08-12-2026"

@@ -37,6 +37,7 @@ def expense_by_category(df):
 
 def income_by_source(df):
     income = df[df["Type"] == 'income']
+
     total_amount = income.groupby("Category")["Amount"].sum()
     income_totals = total_amount.sort_values(ascending= False)
     return income_totals
